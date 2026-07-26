@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Visual Studio Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# MySQL Workbench temporary files
+*.bak
+*.tmp
+
+# Logs
+*.log
